@@ -15,6 +15,7 @@ LookLab is a browser-based color workflow companion for filmmakers, cinematograp
 
 - Node.js 18 or newer
 - npm (included with Node.js)
+- gunicorn>=22.0
 
 ## Run locally
 
